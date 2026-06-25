@@ -1,0 +1,143 @@
+body {
+background: #F8F4EE;
+color: #2B2B2B;
+font-family: "Segoe UI", Arial, sans-serif;
+margin: 0;
+padding: 20px;
+}
+
+h1 {
+text-align: center;
+color: #3A2F2F;
+font-size: 40px;
+margin-bottom: 30px;
+font-weight: 700;
+}
+
+h2 {
+color: #4A3F35;
+margin-bottom: 15px;
+}
+
+.card {
+background: #FFFFFF;
+padding: 20px;
+margin-bottom: 20px;
+border-radius: 18px;
+border-left: 6px solid #D8B4A0;
+box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+transition: 0.3s;
+}
+
+.card:hover {
+transform: translateY(-4px);
+box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.progress {
+width: 100%;
+height: 24px;
+background: #E7D7C9;
+border-radius: 20px;
+overflow: hidden;
+margin-top: 10px;
+}
+
+#bar {
+width: 0%;
+height: 100%;
+background: #22C55E;
+transition: width 0.5s ease;
+}
+
+#status {
+padding: 8px 15px;
+border-radius: 20px;
+color: white;
+font-weight: bold;
+}
+
+.btn {
+width: 100%;
+padding: 14px;
+border: none;
+border-radius: 12px;
+background: #D8B4A0;
+color: white;
+font-size: 16px;
+font-weight: bold;
+cursor: pointer;
+transition: 0.3s;
+}
+
+.btn:hover {
+background: #C89D87;
+}
+
+.sos {
+width: 100%;
+padding: 18px;
+border: none;
+border-radius: 12px;
+background: #EF4444;
+color: white;
+font-size: 20px;
+font-weight: bold;
+cursor: pointer;
+transition: 0.3s;
+margin-top: 20px;
+}
+
+.sos:hover {
+background: #DC2626;
+}
+
+label {
+color: #2B2B2B;
+font-size: 16px;
+font-weight: 500;
+}
+
+input[type="checkbox"] {
+transform: scale(1.2);
+margin-right: 8px;
+accent-color: #D8B4A0;
+}
+
+ul {
+padding-left: 20px;
+}
+
+li {
+margin-bottom: 8px;
+}
+
+#history li {
+color: #2B2B2B;
+}
+
+#timeline li {
+color: #3A2F2F;
+}
+
+#location {
+color: #22C55E;
+font-weight: bold;
+}
+
+#vaultStatus {
+font-weight: bold;
+}
+
+p {
+line-height: 1.6;
+}
+
+hr {
+border: 1px solid #E7D7C9;
+}
+
+
+
+
+

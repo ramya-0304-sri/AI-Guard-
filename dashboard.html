@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Guard Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<h1>🛡️ AI Guard Control Center</h1>
+
+<div class="card">
+
+    <h2>Current Risk Score</h2>
+
+    <div class="progress">
+        <div id="bar"></div>
+    </div>
+
+    <p><b><span id="risk">0</span> / 100</b></p>
+
+    <h3>
+        Status:
+        <span id="status" class="badge normal">SAFE</span>
+    </h3>
+
+    <hr>
+
+    <h2>Risk Factors</h2>
+
+    <label>
+        <input type="checkbox" id="night">
+        Night Time
+    </label>
+
+    <br><br>
+
+    <label>
+        <input type="checkbox" id="isolated">
+        Isolated Location
+    </label>
+
+    <br><br>
+
+    <label>
+        <input type="checkbox" id="running">
+        Sudden Running / Panic Movement
+    </label>
+
+    <br><br>
+
+    <label>
+        <input type="checkbox" id="voice">
+        Distress Voice Detected
+    </label>
+
+    <br><br>
+
+    <label>
+        <input type="checkbox" id="impact">
+        Phone Impact / Fall Detected
+    </label>
+
+    <br><br>
+
+    <label>
+        <input type="checkbox" id="offline">
+        Phone Suddenly Offline
+    </label>
+
+    <br><br>
+
+    <button type="button"
+            onclick="calculateRisk()"
+            class="btn">
+        Analyze Situation
+    </button>
+
+</div>
+
+<div class="card">
+
+    <h2>AI Guard Actions</h2>
+
+    <p id="actionMessage">
+        Waiting for risk analysis...
+    </p>
+
+</div>
+
+<div class="card">
+
+    <h2>Emergency History</h2>
+
+    <ul id="history">
+        <li>No incidents recorded yet</li>
+    </ul>
+
+</div>
+
+<div class="card">
+
+    <h2>Trusted Contacts</h2>
+
+    <ul>
+        <li>👤 Parent: +91 XXXXX XXXXX</li>
+        <li>👤 Friend: +91 XXXXX XXXXX</li>
+        <li>👤 Guardian: +91 XXXXX XXXXX</li>
+    </ul>
+
+</div>
+
+<div class="card">
+
+    <h2>Last Known Location</h2>
+
+    <p id="location">
+        Vijayawada, Andhra Pradesh
+    </p>
+
+</div>
+
+<div class="card">
+
+    <h2>Guardian Mode</h2>
+
+    <p>
+        Stores risk score, emergency history,
+        last known location and incident details
+        before emergency escalation.
+    </p>
+
+</div>
+
+<div class="card">
+
+    <h2>Lost Contact Detection</h2>
+
+    <p>
+        If the device suddenly goes offline during
+        a high-risk situation, AI Guard can notify
+        trusted contacts using the last recorded
+        emergency information.
+    </p>
+
+</div>
+<div class="card">
+
+
+    <h2>Evidence Vault</h2>
+
+    <p><b>Time:</b> <span id="vaultTime">--</span></p>
+
+    <p><b>Risk Score:</b> <span id="vaultRisk">--</span></p>
+
+    <p><b>Location:</b> <span id="vaultLocation">Vijayawada</span></p>
+
+    <p><b>Battery:</b> <span id="vaultBattery">78%</span></p>
+
+    <p><b>Network:</b> <span id="vaultNetwork">Connected</span></p>
+
+    <p><b>Status:</b> <span id="vaultStatus">SAFE</span></p>
+
+
+</div>
+
+<div class="card">
+
+
+    <h2>Emergency Timeline</h2>
+
+    <ul id="timeline">
+        <li>Waiting for events...</li>
+    </ul>
+
+
+</div>
+
+<button type="button"
+        onclick="pressSOS()"
+        class="sos">
+    🚨 EMERGENCY SOS
+</button>
+
+<script src="script.js"></script>
+
+
+</body>
+</html>
